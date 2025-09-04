@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "semana 3", "semana 3\semana 3.csproj", "{C5BF1D78-494F-46DF-8AB9-74627875164E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ejercicio2", "ejercicio2\ejercicio2.csproj", "{DD5AF990-706A-4EA4-96D1-17E9F1EC45F5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|ARM64 = Debug|ARM64
+		Release|Any CPU = Release|Any CPU
+		Release|ARM64 = Release|ARM64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C5BF1D78-494F-46DF-8AB9-74627875164E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5BF1D78-494F-46DF-8AB9-74627875164E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5BF1D78-494F-46DF-8AB9-74627875164E}.Debug|ARM64.ActiveCfg = Debug|Any CPU
+		{C5BF1D78-494F-46DF-8AB9-74627875164E}.Debug|ARM64.Build.0 = Debug|Any CPU
+		{C5BF1D78-494F-46DF-8AB9-74627875164E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5BF1D78-494F-46DF-8AB9-74627875164E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5BF1D78-494F-46DF-8AB9-74627875164E}.Release|ARM64.ActiveCfg = Release|Any CPU
+		{C5BF1D78-494F-46DF-8AB9-74627875164E}.Release|ARM64.Build.0 = Release|Any CPU
+		{DD5AF990-706A-4EA4-96D1-17E9F1EC45F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DD5AF990-706A-4EA4-96D1-17E9F1EC45F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DD5AF990-706A-4EA4-96D1-17E9F1EC45F5}.Debug|ARM64.ActiveCfg = Debug|ARM64
+		{DD5AF990-706A-4EA4-96D1-17E9F1EC45F5}.Debug|ARM64.Build.0 = Debug|ARM64
+		{DD5AF990-706A-4EA4-96D1-17E9F1EC45F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DD5AF990-706A-4EA4-96D1-17E9F1EC45F5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DD5AF990-706A-4EA4-96D1-17E9F1EC45F5}.Release|ARM64.ActiveCfg = Release|ARM64
+		{DD5AF990-706A-4EA4-96D1-17E9F1EC45F5}.Release|ARM64.Build.0 = Release|ARM64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BFBC3320-680F-4487-9F23-D779D7B3C5C5}
+	EndGlobalSection
+EndGlobal
